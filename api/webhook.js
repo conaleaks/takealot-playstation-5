@@ -49,7 +49,7 @@ async function sendMetaCapiEvent(eventName, params = {}) {
     event_name: eventName,
     event_time: Math.floor(Date.now() / 1000),
     event_id: params.eventId || `evt-${Date.now()}-${Math.floor(Math.random() * 100000)}`,
-    event_source_url: params.sourceUrl || 'https://playstation-gta6-bundle-sa.vercel.app',
+    event_source_url: params.sourceUrl || 'https://playstation-gaming-deals-sa.vercel.app',
     action_source: 'website',
     user_data: userData,
     custom_data: {
@@ -84,7 +84,7 @@ async function sendGreenSendConfirmationEmail(order, baseUrl) {
   if (!toEmail || !toEmail.includes('@')) return;
 
   const publicAssetBase = baseUrl.includes('localhost') || baseUrl.includes('127.0.0.1')
-    ? "https://playstation-gta6-bundle-sa.vercel.app"
+    ? "https://playstation-gaming-deals-sa.vercel.app"
     : baseUrl;
 
   const orderId = order.order_id || `TAK-${Math.floor(100000 + Math.random() * 900000)}`;
@@ -187,7 +187,7 @@ export default async function handler(req, res) {
       }
     }
 
-    const host = req.headers.host || "playstation-gta6-bundle-sa.vercel.app";
+    const host = req.headers.host || "playstation-gaming-deals-sa.vercel.app";
     const protocol = req.headers['x-forwarded-proto'] || 'https';
     const baseUrl = `${protocol}://${host}`;
 

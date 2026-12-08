@@ -11,7 +11,7 @@ const crypto = require('crypto');
 
 const PORT = process.env.PORT || 3005;
 const ROOT_DIR = __dirname;
-const PUBLIC_STORE_URL = "https://playstation-gta6-bundle-sa.vercel.app";
+const PUBLIC_STORE_URL = "https://playstation-gaming-deals-sa.vercel.app";
 
 // Carregar variáveis de ambiente do .env
 function loadEnv() {
